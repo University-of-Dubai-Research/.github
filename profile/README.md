@@ -73,6 +73,7 @@ We are proud to announce our core research tracks for the 2026 cycle, funded by 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[UAE Arabic Legal Text Corpus](https://github.com/University-of-Dubai-Research/arabic-legal-text)** | A curated, machine-readable corpus of UAE laws for NLP & AI training. | `NLP` `JSONL` `Law` |
+| **[DGX Spark Lab Kit](https://github.com/University-of-Dubai-Research/dgx-spark-lab-kit)** | Setup guides and scripts for NVIDIA DGX Spark in university labs: Ollama, Open WebUI, models, benchmarking and troubleshooting. | `Bash` `Docker` `Ollama` `GPU` |
 
 ---
 
