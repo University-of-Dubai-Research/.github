@@ -85,10 +85,10 @@ Our commitment to academic excellence is reflected in the exponential growth of 
 ```mermaid
 %%{init: { 'theme': 'default', 'themeVariables': { 'xyChart': { 'plotColorPalette': '#2962ff' } } } }%%
 xychart-beta
-    title "Scopus-Indexed Publications (5-Year Growth)"
-    x-axis ["2020 (93)", "2021 (74)", "2022 (144)", "2023 (247)", "2024 (221)"]
-    y-axis "Publications" 0 --> 300
-    bar [93, 74, 144, 247, 221]
+    title "Scopus-Indexed Publications (6-Year Growth)"
+    x-axis ["2020 (93)", "2021 (74)", "2022 (144)", "2023 (247)", "2024 (221)", "2025 (322)"]
+    y-axis "Publications" 0 --> 350
+    bar [93, 74, 144, 247, 221, 322]
 ```
 ## 📑 Publication Archive
 
@@ -96,6 +96,7 @@ Explore our peer-reviewed journals and articles by year:
 
 | Year | Volume | Link |
 |------|--------|------|
+| **2025** | 322 Publications | 📂 [View List](https://research.ud.ac.ae/2025-publications/) |
 | **2024** | 221 Publications | 📂 [View List](https://research.ud.ac.ae/2024-publications/) |
 | **2023** | 247 Publications | 📂 [View List](https://research.ud.ac.ae/2023-publications/) |
 | **2022** | 144 Publications | 📂 [View List](https://research.ud.ac.ae/2022-publications/) |
